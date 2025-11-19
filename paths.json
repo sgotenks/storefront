@@ -1,12 +1,12 @@
 {
   "mappings": [
-    "/content/citisignal-storefront-demo/:/",
-    "/content/citisignal-storefront-demo/configuration:/.helix/config.json",
-    "/content/citisignal-storefront-demo/headers:/.helix/headers.json",
-    "/content/citisignal-storefront-demo/metadata:/metadata.json",
-    "/content/citisignal-storefront-demo.resource/enrichment/enrichment.json:/enrichment/enrichment.json"
+    "/content/storefront/:/",
+    "/content/storefront/configuration:/.helix/config.json",
+    "/content/storefront/headers:/.helix/headers.json",
+    "/content/storefront/metadata:/metadata.json",
+    "/content/storefront.resource/enrichment/enrichment.json:/enrichment/enrichment.json"
   ],
   "includes": [
-    "/content/citisignal-storefront-demo/"
+    "/content/storefront/"
   ]
 }
