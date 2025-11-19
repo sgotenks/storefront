@@ -1,6 +1,6 @@
 mountpoints:
   /:
-    url: "https://author-p124903-e1367755.adobeaemcloud.com/bin/franklin.delivery/adobedevxsc/citisignal-storefront-demo/main"
+    url: "https://author-p129757-e1266090.adobeaemcloud.com/bin/franklin.delivery/sgotenks/storefront/main"
     type: "markup"
     suffix: ".html"
 folders:
